@@ -2,7 +2,7 @@
 
 Flow exporté dans [`flow-node-red.json`](https://github.com/<votre-compte>/<votre-depot>/blob/main/flow-node-red.json) (menu *Import* de Node-RED).
 
-![Flow Node-RED](images/flow-node-red.png)
+<img width="1207" height="722" alt="Capture d&#39;écran 2026-10-02 094105" src="https://github.com/user-attachments/assets/ad68435d-13ab-409d-9018-cf64fcaf792e" />
 
 ## Principe
 
@@ -31,6 +31,6 @@ Trois nœuds `inject` publient de fausses mesures : **mesure normale** (72 bpm /
 
 Accessible sur `http://localhost:1880/dashboard/heart`.
 
-![Dashboard Node-RED](images/dashboard.png)
+<img width="1881" height="857" alt="Capture d&#39;écran 2026-10-02 094009" src="https://github.com/user-attachments/assets/08a0f8e6-ace0-4730-b1ed-fbbd0355b622" />
 
 ⬅️ [Code Arduino](Code-Arduino) · ➡️ [Utilisation et dépannage](Utilisation-et-Depannage)
