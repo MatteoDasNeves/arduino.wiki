@@ -22,4 +22,4 @@ Les mesures sont aussi publiées en **MQTT** vers **Node-RED**, qui affiche un d
 
 ---
 
-*Projet réalisé par **\<LINCK Nicolas\>** et **\<DAS NEVES Mattéo\>** – **\<ISIS\>***
+*Projet réalisé par **LINCK Nicolas** et **DAS NEVES Mattéo** – **ISIS***
