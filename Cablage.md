@@ -23,8 +23,8 @@
 
 ## Photos du montage
 
-![Vue d'ensemble](images/photo-2.jpg)
+<img width="4000" height="3000" alt="20261002_083103" src="https://github.com/user-attachments/assets/220325b6-5b8d-4045-982e-63408e4be813" />
 
-![Vue de côté avec le capteur](images/photo-3.jpg)
+<img width="4000" height="3000" alt="20261002_083049" src="https://github.com/user-attachments/assets/1fd595ed-9373-4bfc-b820-49975944a6e4" />
 
 ⬅️ [Composants](Parts-Required) · ➡️ [Code Arduino](Code-Arduino)
