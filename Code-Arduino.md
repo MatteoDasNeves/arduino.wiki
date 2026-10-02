@@ -65,6 +65,4 @@ if (millis() - dernierBattement >= intervalleBattement) {
 #define MQTT_BROKER   "broker.emqx.io"
 ```
 
-> 🔐 Ne publiez jamais votre vrai mot de passe WiFi sur GitHub (valeurs factices, ou `secrets.h` dans le `.gitignore`). Sur un broker public, préfixez vos topics (ex. `monnom/heart/...`) : n'importe qui peut s'y abonner.
-
 ⬅️ [Câblage](Cablage) · ➡️ [Flow Node-RED](Flow-Node-RED)
