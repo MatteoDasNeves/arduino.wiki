@@ -2,7 +2,7 @@
 
 **Heart Monitor** mesure le **rythme cardiaque (BPM)**, la **saturation en oxygène (SpO2)** et la **température** avec un capteur MAX30102, puis rend **chaque battement perceptible sans regarder l'écran** :
 
-- 📳 un **moteur** pulse à chaque battement (boîtier imprimé en 3D **BLINDFORCE**, étiqueté en braille),
+- 📳 un **moteur** pulse à chaque battement,
 - 🔔 un **bip** sur le haut-parleur,
 - 🟢🔴 une **LED verte** (rythme normal) ou **rouge** (rythme anormal),
 - 🚨 une **alarme sonore** si le signal est perdu après avoir été détecté.
