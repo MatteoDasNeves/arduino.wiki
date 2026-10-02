@@ -1,6 +1,6 @@
 # ❤️ Heart Monitor – Moniteur cardiaque tactile et sonore
 
-<img width="4000" height="1000" alt="20261002_083115" src="https://github.com/user-attachments/assets/3096aec5-c7ce-4f9a-a2de-d883cc55291c" />
+<img width="4000" height="500" alt="20261002_083115" src="https://github.com/user-attachments/assets/3096aec5-c7ce-4f9a-a2de-d883cc55291c" />
 
 **Heart Monitor** mesure le **rythme cardiaque (BPM)**, la **saturation en oxygène (SpO2)** et la **température** avec un capteur MAX30102, puis rend **chaque battement perceptible sans regarder l'écran** :
 
