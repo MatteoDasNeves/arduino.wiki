@@ -57,8 +57,6 @@ if (millis() - dernierBattement >= intervalleBattement) {
 
 `afficherOLED()` affiche `HEART MONITOR`, le BPM, la SpO2 et un état (`Moteur : ON/OFF`, `Rythme ANORMAL`, `!!! ALARME !!!`).
 
-![Affichage OLED](images/oled.jpg)
-
 ## Configuration à adapter
 
 ```cpp
